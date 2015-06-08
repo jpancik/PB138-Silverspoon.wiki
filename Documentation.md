@@ -29,7 +29,8 @@ Norbert please write down your explanation how the Parser works.
 
 ## SVG generator
 ### Author: Martin Zilak
-Martin please write down your explanation how the SVG generator works.
+
+SVG generation uses Apache Batik SVG Toolkit library. For each board, there exists an SVG template of it, which contains it's simplified graphical representation. Only parts that contain route are always generated, other ones are already in the template. Route parts that are generated in code are then added to the template of selected board. If needed, the board is stretched in width in order to accomodate the width of the generated graphical representation of route.
 
 ## GUI
 ### Author: Juraj Pancik
