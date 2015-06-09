@@ -24,15 +24,19 @@ If you want to save the generated SVG file, follow the instruction there, or go 
 
 # Under the hood
 ## Parser
-### Author: Norbert Slivka
+### Author: Norbert Slivka  
+##### Project report: [docbook](https://github.com/jpancik/PB138-Silverspoon/blob/master/project_report/slivka_report.xml) | [pdf](https://github.com/jpancik/PB138-Silverspoon/blob/master/project_report/slivka_report.pdf)  
+
 The parser was designed as separate part of this project with strong emphasis on scalability. It provides API for anyone to use its output but also has string output built in for convenience of other developers. The parser takes the document as an input and outputs our own custom object forest-like structure written in pure Java. 
 
 ## SVG generator
-### Author: Martin Zilak
+### Author: Martin Zilak  
+##### Project report: [docbook](https://github.com/jpancik/PB138-Silverspoon/blob/master/project_report/zilak_report.xml) | [pdf](https://github.com/jpancik/PB138-Silverspoon/blob/master/project_report/zilak_report.pdf)  
 
 SVG generation uses Apache Batik SVG Toolkit library. For each board, there exists an SVG template of it, which contains it's simplified graphical representation. Only parts that contain route are always generated, other ones are already in the template. Route parts that are generated in code are then added to the template of selected board. If needed, the board is stretched in width in order to accommodate the width of the generated graphical representation of route.
 
 ## GUI
-### Author: Juraj Pancik
+### Author: Juraj Pancik  
+##### Project report: [docbook](https://github.com/jpancik/PB138-Silverspoon/blob/master/project_report/pancik_report.xml) | [pdf](https://github.com/jpancik/PB138-Silverspoon/blob/master/project_report/pancik_report.pdf)  
 
 GUI is standard Swing app in Java.
